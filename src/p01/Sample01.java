@@ -6,6 +6,7 @@ public class Sample01 {
 		// TODO 自動生成されたメソッド・スタブ
 		System.out.println("山田太郎");
 		System.out.println(23);
+		System.out.println("ソルクシーズグループ");
 	}
 
 }
